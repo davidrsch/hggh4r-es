@@ -1,6 +1,8 @@
 project:
   type: book
   output-dir: docs
+  resources:
+    - social-preview.png
 
 book:
   title: "Git y GitHub con R"
@@ -9,7 +11,15 @@ book:
   description: |
     Traducción al español de "Happy Git and GitHub for the useR" de Jenny Bryan.
     Integra Git y GitHub en tu flujo de trabajo con R de forma efectiva y sin fricción.
-  open-graph: true
+  image: social-preview.png
+  image-alt: "Tarjeta con el logotipo HG&GH4R es y el título «Git y GitHub con R»."
+  open-graph:
+    image: social-preview.png
+    image-alt: "Tarjeta con el logotipo HG&GH4R es y el título «Git y GitHub con R»."
+  twitter-card:
+    card-style: summary_large_image
+    image: social-preview.png
+    image-alt: "Tarjeta con el logotipo HG&GH4R es y el título «Git y GitHub con R»."
 
   page-footer:
     left: |
