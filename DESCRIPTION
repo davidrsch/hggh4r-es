@@ -13,8 +13,11 @@ Imports:
     downlit (>= 0.4.1.9000),
     fs,
     glue,
+    knitr,
     readr,
+    rmarkdown,
     sessioninfo,
+    withr,
     xml2
 Encoding: UTF-8
 Remotes:  
