@@ -12,7 +12,7 @@ Esta traducción de "Git & GitHub con R" es un proyecto personal de [David Díaz
 
 Señalar que esta es una traducción textual del libro por lo que cuando se hacen referencias en primera persona se trata de los autores y no el traductor.
 
-Si detecta algún error relacionado con el contenido de la traducción, siéntase libre de abrir un issue o un pull request en este [repositorio](https://github.com/davidrsch/hg-gh4res).
+Si detecta algún error relacionado con el contenido de la traducción, siéntase libre de abrir un issue o un pull request en este [repositorio](https://github.com/davidrsch/hggh4r-es).
 
 # English
 
@@ -28,4 +28,4 @@ This translation of "Happy Git and GitHub for the useR" is a personal project by
 
 Note that this is a verbatim translation of the book so when references are made in the first person it is the authors and not the translator.
 
-If you spot any issue related to the translation content, feel free to open an issue or pull request on this [repository](https://github.com/davidrsch/r4dses).
+If you spot any issue related to the translation content, feel free to open an issue or pull request on this [repository](https://github.com/davidrsch/hggh4r-es).
