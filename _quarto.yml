@@ -118,6 +118,7 @@ lang: es
 
 format:
   html:
+    canonical-url: true
     theme:
       - cosmo
       - hgitwithr.scss
